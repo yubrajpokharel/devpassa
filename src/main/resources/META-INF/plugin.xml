@@ -1,0 +1,15 @@
+<idea-plugin>
+    <id>com.devpassa.intellij</id>
+    <name>Dev Passa</name>
+    <vendor email="devpassa@example.com">Dev Passa</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+            id="Dev Passa"
+            anchor="right"
+            factoryClass="com.devpassa.intellij.DevPassaToolWindowFactory"
+            icon="/icons/devpassaToolWindow.svg"/>
+    </extensions>
+</idea-plugin>
