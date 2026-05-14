@@ -2,8 +2,6 @@
 
 Dev Passa is an IntelliJ IDEA tool window inspired by the AwesomeDevTools Chrome extension at:
 
-`/Users/s2151621/Desktop/GitTerm/AwesomeDevTools`
-
 It includes:
 
 - Screenshot capture for the IDE window, the screen, or a selected area, with copy/save support.
