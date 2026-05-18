@@ -19,6 +19,8 @@ dependencies {
         pluginVerifier()
         zipSigner()
     }
+
+    implementation("com.cronutils:cron-utils:9.2.0")
 }
 
 java {
@@ -37,7 +39,7 @@ intellijPlatform {
 
     pluginConfiguration {
         id = "com.devpassa.intellij"
-        name = "Dev Passa"
+        name = "Dev Passa (Dev Buddy)"
 
         description = """
             A compact IntelliJ IDEA developer toolbox for screenshots, JSON formatting,
